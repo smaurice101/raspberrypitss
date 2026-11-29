@@ -123,9 +123,9 @@
              - name: step2preprocess_data_topic # STEP 2 
                value: 'iot-preprocess,iot-preprocess2'                           
              - name: step4raw_data_topic # STEP 4
-               value: 'iot-raw-data'                           
+               value: 'quantstream-futures-raw-data'                           
              - name: step4preprocess_data_topic # STEP 4
-               value: 'iot-preprocess'                                                         
+               value: 'quanstream-futures-preprocess'                                                         
              - name: step4preprocesstypes # STEP 4
                value: 'raw'                                                         
              - name: step4jsoncriteria # STEP 4
