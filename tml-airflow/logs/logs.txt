@@ -7099,3 +7099,14 @@ Already up to date.
 [INFO 2026-11-29_01:50:29] TML Solution Studio: Starting Git commit process for project: quantstream-futures-3f10
 [INFO 2026-11-29_03:14:15] Localfile producing DAG in tml_read_LOCALFILE_step_3_kafka_producetotopic_dag-quantstream-futures-3f10.py
 [INFO 2026-11-29_03:14:34] Docker DAG in tml_system_step_8_deploy_solution_to_docker_dag-quantstream-futures-3f10.py
+=============================================================
+🚀 STARTING 4-STEP OPTIMIZATION FOR: maadsdocker/quantstream-futures-3f10-ml-amd64-tmlworking
+=============================================================
+397926e80ee5b3cde88f9ef83ae3d98a88bb393f613f94993a21938d94e9181d
+sha256:211730b55acefa5f588d4994ec78055d7d161304b704d07f8f95f38fc17eb0ee
+WARNING! Your password will be stored unencrypted in /root/.docker/config.json.
+Configure a credential helper to remove this warning. See
+https://docs.docker.com/engine/reference/commandline/login/#credentials-store
+
+Login Succeeded
+[INFO 2026-11-29_03:15:07] DAG 10: Successfully processed inline template criteria tokens for asset: /quantstream-futures-3f10-ml/docs/source/index.rst
