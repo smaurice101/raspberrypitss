@@ -7211,3 +7211,9 @@ Login Succeeded
 🚀 STARTING 4-STEP OPTIMIZATION FOR: maadsdocker/quantstream-futures-3f10-ml-amd64-tmlworking
 =============================================================
 6bff4a3d804782765310e0ebdea4b40c300c7ccacaa0f1aa0827831964620be7
+sha256:4cb47915742ba05abf0813894c746bdd2588aeb794e0a3766be61c99bde2d74d
+WARNING! Your password will be stored unencrypted in /root/.docker/config.json.
+Configure a credential helper to remove this warning. See
+https://docs.docker.com/engine/reference/commandline/login/#credentials-store
+
+Login Succeeded
