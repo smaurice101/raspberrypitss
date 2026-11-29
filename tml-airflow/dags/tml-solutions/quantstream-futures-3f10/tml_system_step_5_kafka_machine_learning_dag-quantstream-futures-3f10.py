@@ -21,7 +21,7 @@ default_args = {
     'producerid': 'iotsolution', # <<< *** Change as needed
     'preprocess_data_topic': 'iot-preprocess', # << *** topic/data to use for training datasets - You created this in STEP 2
     'ml_data_topic': 'ml-data', # topic to store the trained algorithms  - You created this in STEP 2
-    'identifier': 'QuantStream AI solution', # <<< *** Change as needed
+    'identifier': 'QuantStream Futures AI solution', # <<< *** Change as needed
     'companyname': 'Otics', # <<< *** Change as needed
     'myemail': 'Your email', # <<< *** Change as needed
     'mylocation': 'Your location', # <<< *** Change as needed
