@@ -28,7 +28,7 @@ default_args = {
     'brokerhost': '', # <<< *** Leave as is
     'brokerport': -999, # <<< *** Leave as is
     'streamstojoin': 'date,features_X.x1_tick_return,features_X.x2_session_return,features_X.x4_range_drift,features_X.x6_realized_volatility,features_X.x8_sma_distance,features_X.x9_acceleration,features_X.delta_hdd_7d,features_X.delta_cdd_7d,features_X.latest_hdd_7d,features_X.latest_cdd_7d,features_X.weather_shift,features_X.weather_has_shift',    'inputdata': '', # << ** You can specify independent variables manually - rather than consuming from the preprocess_data_topic stream
-    'consumefrom': 'ml-data', # << This is ml_data_topic in STEP 5 that contains the estimated parameters
+    'consumefrom': 'ml-data-futures', # << This is ml_data_topic in STEP 5 that contains the estimated parameters
     'mainalgokey': '', # leave blank
     'offset': -1, # << ** input data will start from the end of the preprocess_data_topic and rollback maxrows
     'delay': 60, # << network delay parameter
