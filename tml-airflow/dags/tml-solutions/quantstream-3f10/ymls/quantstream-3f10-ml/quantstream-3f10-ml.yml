@@ -15,7 +15,7 @@
          spec:
            containers:
            - name: quantstream-3f10-ml
-             image: maadsdocker/quantstream-3f10-ml-amd64:latest
+             image: maadsdocker/quantstream-futures-3f10-ml-amd64:latest
              volumeMounts:
              - name: dockerpath
                mountPath: /var/run/docker.sock
