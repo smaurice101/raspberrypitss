@@ -7854,3 +7854,4 @@ https://docs.docker.com/engine/reference/commandline/login/#credentials-store
 Login Succeeded
 ✅ PIPELINE COMPLETE: maadsdocker/quantstream-futures-3f10-ml-amd64 has been processed successfully.
 =============================================================
+[INFO 2026-12-11_01:07:27] Localfile producing DAG in tml_read_LOCALFILE_step_3_kafka_producetotopic_dag-quantstream-futures-3f10.py
